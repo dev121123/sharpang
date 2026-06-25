@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SharppAngle Interio - Corporate Interior Design & Turnkey Solutions</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/MaterialDesign-Webfont/7.4.47/css/materialdesignicons.min.css"
+        integrity="sha512-/k658G6UsCvbkGRB3vPXpsPHgWeduJwiWGPCGS14IQw3xpr63AEMdA8nMYG2gmYkXitQxDTn6iiK/2fD4T87qA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style3.css">
+    <style>
+        #home {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+        #home::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            /* Adjust the opacity as needed */
+            z-index: 1;
+        }
+
+        .hero-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Full width & height, crop if needed */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="#"><img src="imag/logo.webp" width="150" alt="SharppAngle Interio"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item ms-4">
+                        <span class="contact-info">
+                            <i class="fas fa-envelope me-1"></i>interiowithkundan@gmail.com
+                            <i class="fas fa-phone ms-3 me-1"></i>+91 8210215503
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="imag/video.mp4" type="video/mp4">
+        </video>
+    </section>
+    <!-- Consultation Modal -->
+    <div id="consultationModal" class="consultation-modal">
+        <div class="modal-content-consultation">
+            <span class="close-modal" onclick="closeConsultationModal()">&times;</span>
+            <h2>Book Your Free Consultation</h2>
+            <form id="consultationForm" onsubmit="handleFormSubmit(event)">
+                <input type="text" name="name" placeholder="Your Name *" required>
+                <input type="email" name="email" placeholder="Your Email *" required>
+                <input type="tel" name="phone" placeholder="Your Phone *" required>
+                <textarea name="message" placeholder="Tell us about your project" rows="4"></textarea>
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center g-5 py-md-5 py-4">
+                <div class="col-lg-5 m-0" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-image">
+                        <img src="imag/about.jpeg" alt="Restaurant interior design by SharppAngle Interio">
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="about-content">
+                        <h2>About SharppAngle Interio</h2>
+                        <p>SharppAngle INTERIO is a design-driven interior studio with nearly two decades of experience
+                            in crafting luxury residential and sophisticated commercial environments.</p>
+                        <p>Our philosophy is simple — great interiors begin with a clear vision and meticulous attention
+                            to detail. Every project is approached with a deep understanding of spatial planning,
+                            aesthetics, and the way people interact with their surroundings.</p>
+                        <p>From concept development and spatial planning to bespoke detailing and turnkey execution, our
+                            team delivers complete interior solutions tailored to each client's vision. We combine
+                            creativity with technical precision to ensure every design is both visually striking and
+                            highly functional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Makes Us Different Section -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>What Makes Us Different</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-2-4 col-6" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Design with Purpose</h3>
+                        <p>Every space is carefully designed to balance beauty, functionality, and user experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2-4 col-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Nearly Two Decades of Expertise</h3>
+                        <p>Extensive experience in delivering residential and commercial interior projects.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2-4 col-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3>Advanced Design Technology</h3>
+                        <p>Realistic design visualization ensures clarity and confidence before execution.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2-4 col-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>End-to-End Project Delivery</h3>
+                        <p>From concept to completion, every stage is managed with precision and professionalism.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2-4 col-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="400">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Client Trust & Relationships</h3>
+                        <p>Much of our work comes from referrals and repeat collaborations — a reflection of our
+                            commitment to excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <!-- <section class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
+                    <div class="stat-item">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="200">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="300">
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Quality Assurance</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="services-header" data-aos="fade-up">
+                <h2>OUR SERVICES</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-4 col-lg-4 mb-3" data-aos="fade-up" data-aos-duration="800">
+                    <div class="service-card h-100 ">
+                        <div class="card-img p-2">
+                            <img src="imag/residential.jpeg" class="rounded-3" alt="Residential interiors">
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Residential Interiors</h3>
+                            <p>Bespoke interior environments designed to reflect individual lifestyles, comfort, and
+                                elegance.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4 mb-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="service-card h-100 ">
+                        <div class="card-img p-2">
+                            <img src="imag/commercial.png" class="rounded-3" alt="Commercial interiors">
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Commercial Interiors</h3>
+                            <p>Modern commercial spaces that combine functionality, brand identity, and refined design
+                                aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4 mb-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="service-card h-100 ">
+                        <div class="card-img p-2">
+                            <img src="imag/space-planning.png" class="rounded-3"
+                                alt="Interior design and space planning">
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Interior Design & Space Planning</h3>
+                            <p>Strategic planning that maximizes spatial efficiency while maintaining design harmony.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4 mb-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="service-card h-100 mt-md-3 ">
+                        <div class="card-img p-2">
+                            <img src="imag/3d.jpeg" class="rounded-3" alt="3D visualization and design development">
+                        </div>
+                        <div class="service-card-body">
+                            <h3>3D Visualization & Design Development</h3>
+                            <p>Immersive design presentations that allow clients to experience the space before
+                                execution.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="service-card h-100 mt-md-3">
+                        <div class="card-img p-2">
+                            <img src="imag/turnkey.jpeg" class="rounded-3" alt="Turnkey interior solutions">
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Turnkey Interior Solutions</h3>
+                            <p>End-to-end project management from concept to completion, ensuring seamless delivery and
+                                superior craftsmanship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- <section class="consultation-bg text-white">
+        <div class="container">
+            <div class="row">
+                <div class="section-title mb-4">
+                    <h2 class="text-center">The SharppAngle INTERIO Experience</h2>
+                    <p class="subtitle text-center">Choosing SharppAngle Interio means partnering with a design studio
+                        that values creativity, clarity, and craftsmanship. From the first conversation to the final
+                        handover, our approach is built on collaboration, transparency, and meticulous attention to
+                        detail. Clients are guided through a seamless process that combines conceptual design, advanced
+                        visualization, and professional execution. The result is more than just a finished space — it is
+                        a carefully curated environment designed to enhance everyday living and working experiences.</p>
+                </div>
+                <div class="consultation-button text-center">
+                    <a href="" class="btn btn-white rounded-pill text-white border px-5 py-2"
+                        onclick="openConsultationModal()">Let's Create Something Exceptional</a>
+                </div>
+                <div class="card-section mt-md-5 mt-5">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="card bg-white p-3 h-100">
+                                <div class="icon">
+                                    <i class="fas fa-lightbulb fa-3x text-primary"></i>
+                                </div>
+                                <div class="content mt-4">
+                                    <h5 class="fw-bold">Design with Purpose</h5>
+                                    <p>Every space is carefully designed to balance beauty, functionality, and user
+                                        experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-white p-3 h-100">
+                                <div class="icon">
+                                    <i class="fas fa-award fa-3x text-primary"></i>
+                                </div>
+                                <div class="content mt-4">
+                                    <h5 class="fw-bold">Two Decades of Expertise</h5>
+                                    <p>Extensive experience in delivering residential and commercial interior projects
+                                        worldwide.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-white p-3 h-100">
+                                <div class="icon">
+                                    <i class="fas fa-cube fa-3x text-primary"></i>
+                                </div>
+                                <div class="content mt-4">
+                                    <h5 class="fw-bold">Advanced Technology</h5>
+                                    <p>Realistic design visualization ensures clarity and confidence before execution.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-white p-3 h-100">
+                                <div class="icon">
+                                    <i class="fas fa-handshake fa-3x text-primary"></i>
+                                </div>
+                                <div class="content mt-4">
+                                    <h5 class="fw-bold">End-to-End Delivery</h5>
+                                    <p>From concept to completion, every stage is managed with precision and
+                                        professionalism.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </div>
+
+    </section> -->
+
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="process-title-box" data-aos="zoom-in">
+                <h2>Our Design Process</h2>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-duration="800">
+                    <div class="process-item">
+                        <div class="process-image">
+                            <img src="imag/gallery/13.jpeg" alt="Step 1 - Discovery">
+                        </div>
+                        <h3>Discovery</h3>
+                        <p class="text-center mt-2">Understanding the client's vision, lifestyle, and spatial
+                            requirements.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-duration="800"
+                    data-aos-delay="100">
+                    <div class="process-item">
+                        <div class="process-image">
+                            <img src="imag/gallery/14.jpeg" alt="Step 2 - Concept Creation">
+                        </div>
+                        <h3>Concept Creation</h3>
+                        <p class="text-center mt-2">Developing design narratives, spatial layouts, and material
+                            concepts.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-duration="800"
+                    data-aos-delay="200">
+                    <div class="process-item">
+                        <div class="process-image">
+                            <img src="imag/gallery/15.jpeg" alt="Step 3 - Visualization">
+                        </div>
+                        <h3>Visualization</h3>
+                        <p class="text-center mt-2">Presenting detailed 3D renderings and design presentations for
+                            complete clarity.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-duration="800"
+                    data-aos-delay="300">
+                    <div class="process-item">
+                        <div class="process-image">
+                            <img src="imag/gallery/6.jpeg" alt="Step 4 - Design Development">
+                        </div>
+                        <h3>Design Development</h3>
+                        <p class="text-center mt-2">Preparing technical drawings, detailing, and project specifications.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-duration="800"
+                    data-aos-delay="400">
+                    <div class="process-item">
+                        <div class="process-image">
+                            <img src="imag/gallery/7.jpeg" alt="Step 5 - Execution">
+                        </div>
+                        <h3>Execution</h3>
+                        <p class="text-center mt-2">Delivering the project with precision through skilled craftsmanship
+                            and quality supervision.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    </section>
+
+    <!-- Design Philosophy Section -->
+    <section class="philosophy-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="philosophy-image">
+                        <img src="imag/gallery/4.jpeg" alt="Our Design Philosophy">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="philosophy-content">
+                        <h2>Our Design Philosophy</h2>
+                        <p>At SharppAngle INTERIO, design is not simply about aesthetics — it is about creating
+                            meaningful spatial experiences.</p>
+                        <p>We believe that every space should reflect a perfect balance between form, function, and
+                            emotion. Our design philosophy is rooted in understanding how people live, work, and
+                            interact with their environment. By carefully studying spatial flow, materials, lighting,
+                            and textures, we create interiors that feel both elegant and purposeful.</p>
+                        <p>Each project is treated as a unique design journey where creativity meets technical
+                            precision. The result is a space that is timeless, refined, and deeply connected to the
+                            client's vision.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section" data-aos="fade-up">
+                <div class=" section-header text-center pt-5 pb-0 mb-0" data-aos="fade-up">
+                    <h2 class="text-white"> Signature Projects</h2>
+                    <p class="text-white text-center">Over the past two decades, SharppAngle INTERIO has delivered a
+                        diverse
+                        portfolio of residential and
+                        commercial interior projects across multiple cities. Our work ranges from modern luxury
+                        residences
+                        and sophisticated apartments to dynamic commercial and workspace interiors. Every project
+                        reflects
+                        our commitment to thoughtful design, precise detailing, and superior craftsmanship. Rather than
+                        following trends, we focus on creating timeless interiors that remain elegant and functional for
+                        years to come.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" style="padding-top: 80px;" id="galleryGrid"></div>
+
+        <!-- Lightbox -->
+        <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+            <!-- Top bar -->
+            <div class="lb-topbar">
+                <span class="lb-counter" id="lbCounter"></span>
+                <span class="lb-title" id="lbTitle"></span>
+                <button class="lb-btn close-btn" id="lbClose" title="Close (Esc)">
+                    <i class="bi bi-x-lg text-white"></i>
+                </button>
+            </div>
+
+            <!-- Pill counter -->
+            <div class="pill-counter" id="lbPill"></div>
+
+            <!-- Side arrows -->
+            <button class="lb-arrow prev" id="lbPrev" title="Previous (←)"><i
+                    class="bi bi-chevron-left text-white"></i></button>
+            <button class="lb-arrow next" id="lbNext" title="Next (→)"><i
+                    class="bi bi-chevron-right text-white"></i></button>
+
+            <!-- Zoom controls -->
+            <div class="zoom-controls">
+                <button class="lb-btn" id="zoomIn" title="Zoom in"><i class="bi bi-zoom-in text-white"></i></button>
+                <button class="lb-btn" id="zoomOut" title="Zoom out"><i class="bi bi-zoom-out text-white"></i></button>
+                <button class="lb-btn" id="zoomReset" title="Reset zoom"><i
+                        class="bi bi-aspect-ratio text-white"></i></button>
+                <button class="lb-btn" id="downloadBtn" title="Download"><i
+                        class="bi bi-download text-white"></i></button>
+            </div>
+
+            <!-- Main image -->
+            <div class="lb-img-wrap" id="lbImgWrap">
+                <img id="lbImg" src="" alt="" />
+            </div>
+
+            <!-- Caption -->
+            <div class="lb-caption">
+                <div class="tag" id="lbTag"></div>
+                <div class="title" id="lbCaption"></div>
+            </div>
+
+            <!-- Controls row -->
+            <div class="lb-controls">
+                <button class="lb-btn" id="lbPrev2" title="Previous"><i
+                        class="bi bi-arrow-left text-white"></i></button>
+                <button class="lb-btn" id="autoPlayBtn" title="Auto play"><i
+                        class="bi bi-play-fill text-white"></i></button>
+                <button class="lb-btn" id="lbNext2" title="Next"><i class="bi bi-arrow-right text-white"></i></button>
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="lb-thumbs" id="lbThumbs"></div>
+        </div>
+    </section>
+
+
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="mission-box">
+                        <h3>Our Mission</h3>
+                        <p>To create innovative residential and commercial interiors that seamlessly combine creativity,
+                            functionality, and exceptional craftsmanship, while delivering complete turnkey solutions
+                            with precision and professionalism.</p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="vision-box">
+                        <h3>Our Vision</h3>
+                        <p>To establish SharppAngle INTERIO as a trusted and distinguished interior design studio known
+                            for crafting timeless residential and commercial spaces where innovative design, thoughtful
+                            planning, and exceptional craftsmanship come together to create inspiring environments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content" data-aos="fade-up" data-aos-duration="1000">
+                <h2>Let's Create Something Exceptional</h2>
+                <p class="cta-subtitle">Whether you are designing a luxury home, modern workspace, or commercial
+                    environment, SharppAngle INTERIO brings your vision to life through thoughtful design and meticulous
+                    execution.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-cta-primary" onclick="openConsultationModal()">Start Your Project with Us
+                        Today</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder-section">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="founder-content">
+                        <h2>Founder's Message</h2>
+
+                        <p>
+                            Designing Spaces. Defining Experiences.
+                            At SharppAngle INTERIO, we don’t just design interiors — we create experiences that inspire,
+                            perform, and leave a lasting impression.
+                            Our vision is simple: to transform ordinary spaces into environments that reflect ambition,
+                            elegance, and purpose. Every project is built on creative thinking, precise execution, and
+                            an uncompromising commitment to quality.
+                            We believe great design is where innovation meets functionality — delivering interiors that
+                            not only look exceptional but elevate the way people live and work.
+                            Every space tells a story. Our mission is to make yours unforgettable.
+                            Imagine | Innovate | Inspire
+                            Kundan Kr Sinha
+                            Founder & Creative Director
+                            SharppAngle INTERIO
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="founder-image">
+                        <img src="imag/founder.jpeg" alt="Kundan Kr. Sinha - Founder">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><img src="imag/logo.webp" width="150" alt="SharppAngle Interio"></div>
+                <div class="footer-info mt-3">
+                    <p><i class="fas fa-map-marker-alt me-2"></i>3rd Floor, BANDO ENCLAVE, SATYARI TOLI ROAD NO:-01,
+                        SOLANKI, SINGHMORE, HATIA, RANCHI-834003, JHARKHAND (INDIA)</p>
+                    <p><i class="fas fa-envelope me-2"></i>interiowithkundan@gmail.com</p>
+                    <p><i class="fas fa-phone me-2"></i>+91 8210215503 | +91 8210789308 | +91 651-7966564</p>
+                    <p><i class="fas fa-globe me-2"></i>www.sharpangleinterio.com</p>
+                </div>
+                <div class="footer-links mt-3">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Slick Slider JS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100,
+            easing: 'ease-in-out'
+        });
+
+        // Consultation Modal Functions
+        function openConsultationModal() {
+            document.getElementById('consultationModal').style.display = 'block';
+        }
+
+        function closeConsultationModal() {
+            document.getElementById('consultationModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('consultationModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Handle form submission
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Thank you! We will contact you soon.');
+            closeConsultationModal();
+            document.getElementById('consultationForm').reset();
+        }
+
+        // Navbar scroll effect
+        // window.addEventListener('scroll', function () {
+        //     const navbar = document.querySelector('.navbar');
+        //     if (window.scrollY > 50) {
+        //         navbar.style.background = 'rgba(0, 0, 0, 0.95)';
+        //     } else {
+        //         navbar.style.background = 'rgba(0, 0, 0, 0.7)';
+        //     }
+        // });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 70;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+    </script>
+
+    <script>
+        $(document).ready(function () {
+            $('.image-slider').slick({
+                slidesToShow: 3,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 3000,
+                dots: false,
+                arrows: true,
+                infinite: true,
+                speed: 500,
+                responsive: [
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            slidesToShow: 1,
+                            slidesToScroll: 1
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+    <script>
+        /* ── Data ── */
+        const images = [
+            { src: 'imag/gallery/1.jpeg', thumb: 'imag/gallery/1.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/2.jpeg', thumb: 'imag/gallery/2.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/3.jpeg', thumb: 'imag/gallery/3.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/4.jpeg', thumb: 'imag/gallery/4.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/5.jpeg', thumb: 'imag/gallery/5.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/6.jpeg', thumb: 'imag/gallery/6.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/7.jpeg', thumb: 'imag/gallery/7.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/8.jpeg', thumb: 'imag/gallery/8.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/9.jpeg', thumb: 'imag/gallery/9.jpeg', caption: '', tag: ' ' },
+            { src: 'imag/gallery/10.jpeg', thumb: 'imag/gallery/10.jpeg', caption: '', tag: '   ' },
+            { src: 'imag/gallery/11.jpeg', thumb: 'imag/gallery/11.jpeg', caption: '', tag: '   ' },
+            { src: 'imag/gallery/12.jpeg', thumb: 'imag/gallery/12.jpeg', caption: '', tag: '   ' },
+        ];
+
+        /* ── Build grid ── */
+        const grid = document.getElementById('galleryGrid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        let activeFilter = 'all';
+
+        function buildGrid(filter) {
+            grid.innerHTML = '';
+            const list = filter === 'all' ? images : images.filter(i => i.tag === filter);
+            list.forEach((img, idx) => {
+                const realIdx = images.indexOf(img);
+                const card = document.createElement('div');
+                card.className = 'gallery-card';
+                card.innerHTML = `
+          <img src="${img.src}" alt="${img.caption}" loading="lazy"/>
+          <div class="card-overlay">
+            <span class="zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+            <span class="tag">${img.tag}</span>
+            <span class="caption">${img.caption}</span>
+          </div>`;
+                card.addEventListener('click', () => openLightbox(realIdx));
+                grid.appendChild(card);
+            });
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.filter;
+                buildGrid(activeFilter);
+            });
+        });
+
+        buildGrid('all');
+
+        /* ── Lightbox state ── */
+        const lb = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lbImg');
+        const lbImgWrap = document.getElementById('lbImgWrap');
+        const lbThumbs = document.getElementById('lbThumbs');
+        const lbCounter = document.getElementById('lbCounter');
+        const lbPill = document.getElementById('lbPill');
+        const lbTitle = document.getElementById('lbTitle');
+        const lbCaption = document.getElementById('lbCaption');
+        const lbTag = document.getElementById('lbTag');
+
+        let current = 0;
+        let zoomLevel = 1;
+        let autoTimer = null;
+        let isPlaying = false;
+
+        /* ── Build thumbnails ── */
+        function buildThumbs() {
+            lbThumbs.innerHTML = '';
+            images.forEach((img, i) => {
+                const th = document.createElement('img');
+                th.src = img.thumb;
+                th.className = 'lb-thumb';
+                th.alt = img.caption;
+                th.addEventListener('click', () => goTo(i));
+                lbThumbs.appendChild(th);
+            });
+        }
+        buildThumbs();
+
+        function updateThumbs() {
+            document.querySelectorAll('.lb-thumb').forEach((t, i) => {
+                t.classList.toggle('active', i === current);
+            });
+            // scroll active thumb into view
+            const active = lbThumbs.querySelectorAll('.lb-thumb')[current];
+            if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+
+        function openLightbox(idx) {
+            current = idx;
+            lb.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            zoomLevel = 1;
+            lbImg.style.transform = `scale(1)`;
+            renderSlide();
+        }
+
+        function closeLightbox() {
+            lb.classList.remove('open');
+            document.body.style.overflow = '';
+            stopAutoPlay();
+        }
+
+        function renderSlide(animate = false) {
+            const img = images[current];
+
+            if (animate) {
+                lbImg.classList.add('fade-out');
+                setTimeout(() => {
+                    lbImg.src = img.src;
+                    lbImg.alt = img.caption;
+                    lbImg.classList.remove('fade-out');
+                }, 220);
+            } else {
+                lbImg.src = img.src;
+                lbImg.alt = img.caption;
+            }
+
+            lbCaption.textContent = img.caption;
+            lbTag.textContent = img.tag;
+            lbTitle.textContent = img.caption;
+            lbCounter.textContent = `${current + 1} / ${images.length}`;
+            lbPill.textContent = `${current + 1} of ${images.length}`;
+            zoomLevel = 1;
+            lbImg.style.transform = `scale(1)`;
+            updateThumbs();
+        }
+
+        function goTo(idx) {
+            current = (idx + images.length) % images.length;
+            renderSlide(true);
+        }
+
+        /* ── Controls ── */
+        document.getElementById('lbClose').addEventListener('click', closeLightbox);
+        document.getElementById('lbPrev').addEventListener('click', () => goTo(current - 1));
+        document.getElementById('lbNext').addEventListener('click', () => goTo(current + 1));
+        document.getElementById('lbPrev2').addEventListener('click', () => goTo(current - 1));
+        document.getElementById('lbNext2').addEventListener('click', () => goTo(current + 1));
+
+        /* Zoom */
+        document.getElementById('zoomIn').addEventListener('click', () => {
+            zoomLevel = Math.min(zoomLevel + 0.25, 3);
+            lbImg.style.transform = `scale(${zoomLevel})`;
+        });
+        document.getElementById('zoomOut').addEventListener('click', () => {
+            zoomLevel = Math.max(zoomLevel - 0.25, 0.5);
+            lbImg.style.transform = `scale(${zoomLevel})`;
+        });
+        document.getElementById('zoomReset').addEventListener('click', () => {
+            zoomLevel = 1;
+            lbImg.style.transform = `scale(1)`;
+        });
+
+        /* Download */
+        document.getElementById('downloadBtn').addEventListener('click', () => {
+            const a = document.createElement('a');
+            a.href = images[current].src;
+            a.download = images[current].caption.replace(/\s+/g, '_') + '.jpg';
+            a.target = '_blank';
+            a.click();
+        });
+
+        /* Auto play */
+        const autoPlayBtn = document.getElementById('autoPlayBtn');
+        function startAutoPlay() {
+            isPlaying = true;
+            autoPlayBtn.innerHTML = '<i class="bi bi-pause-fill"></i>';
+            autoTimer = setInterval(() => goTo(current + 1), 2800);
+        }
+        function stopAutoPlay() {
+            isPlaying = false;
+            autoPlayBtn.innerHTML = '<i class="bi bi-play-fill"></i>';
+            clearInterval(autoTimer);
+        }
+        autoPlayBtn.addEventListener('click', () => isPlaying ? stopAutoPlay() : startAutoPlay());
+
+        /* Keyboard nav */
+        document.addEventListener('keydown', e => {
+            if (!lb.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') goTo(current - 1);
+            if (e.key === 'ArrowRight') goTo(current + 1);
+            if (e.key === '+') document.getElementById('zoomIn').click();
+            if (e.key === '-') document.getElementById('zoomOut').click();
+        });
+
+        /* Close on backdrop */
+        lb.addEventListener('click', e => {
+            if (e.target === lb) closeLightbox();
+        });
+
+        /* Touch swipe */
+        let touchStartX = 0;
+        lb.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+        lb.addEventListener('touchend', e => {
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
+        });
+    </script>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918210215503" target="_blank" class="whatsapp-float" style="text-decoration: none;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+
+</html>
